@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_reg_shoesize_height",
+  "source_file": "StatsII Final Project/Shoesizes (1).sas",
+  "source_blob_sha": "296f9f3f056649ec62bc38c82a1520bc150b91a6",
+  "source_commit": "7c0a58bd729963f1cb3c52a8c9e20f1eae10b3b9",
+  "notes": "Author's StatsII final project: splits a shoe-size/height sample by sex, fits a simple linear regression (Height on Size) per group via PROC REG, and reports Pearson correlation via PROC CORR. Original INFILE pointed at a SAS Studio cloud path (/folders/myfolders/...) not resolvable off-platform; substituted with an inline DATALINES step carrying the same 28 rows visible in the author's own 'Original Data' PROC PRINT output (StatsII Final Project/Results_ Shoesizes.sas.pdf), so PROC REG/PROC CORR run against the identical data and reproduce the author's own reported regression line (y-hat = 61.67176 + 0.89313x for men). No other logic changed; footnote text ASCII-normalized (y-hat for the y-hat glyph)."
+}
