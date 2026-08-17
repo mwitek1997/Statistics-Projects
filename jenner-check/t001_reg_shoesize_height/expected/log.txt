@@ -1,0 +1,56 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to Original Data.
+NOTE: DATA shoesize
+
+NOTE: Processing inline DATALINES (28 lines)
+
+NOTE: Read 28 rows from DATALINES.
+NOTE: Wrote shoesize (28 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=shoesize
+
+NOTE: PROC PRINT completed: 28 observations printed, 3 variables
+NOTE: Option TITLE changed to Mens Data.
+NOTE: DATA shoesizeMen
+
+
+NOTE: Read 28 rows from shoesize.
+NOTE: Wrote shoesizeMen (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=shoesizeMen
+
+NOTE: PROC PRINT completed: 14 observations printed, 3 variables
+NOTE: Option TITLE changed to Females Data.
+NOTE: DATA shoesizeFemale
+
+
+NOTE: Read 28 rows from shoesize.
+NOTE: Wrote shoesizeFemale (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=shoesizeFemale
+
+NOTE: PROC PRINT completed: 14 observations printed, 3 variables
+NOTE: Option TITLE changed to Mens Regression Line.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC REG data=shoesizeMen
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Option TITLE changed to Correlation between Height and Size.
+NOTE: PROC CORR data=shoesizeMen
+
+NOTE: Option TITLE changed to Womens Regression Line.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC REG data=shoesizeFemale
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: Option TITLE changed to Correlation between Height and Size.
+NOTE: PROC CORR data=shoesizeFemale
+
